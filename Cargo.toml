@@ -10,6 +10,10 @@ keywords = ["autumn", "opentelemetry", "otlp", "tracing", "plugin"]
 categories = ["web-programming", "development-tools::debugging"]
 exclude = [".github/", "docs/", "CLAUDE.md", "clippy.toml", "proptest-regressions/"]
 
+[workspace]
+# The xtask crate is the task runner. It is not published.
+members = [".", "xtask"]
+
 [features]
 # Both transports. Disable one to shrink the build.
 default = ["grpc", "http"]

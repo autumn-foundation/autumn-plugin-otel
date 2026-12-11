@@ -4,6 +4,8 @@ The OpenTelemetry traces/metrics/logs exporter for the Autumn web framework.
 
 ## Build gates (run all three, in this order)
 
+CI runs each gate through `cargo xtask <task>` (`xtask/src/repo.rs`). `cargo xtask list` shows the commands. `cargo xtask ci` runs all CI tasks in order. A new CI step is a task plus one `run: cargo xtask <task>` line. Do not put logic in the YAML.
+
 Every Cargo command runs with:
 
 ```bash

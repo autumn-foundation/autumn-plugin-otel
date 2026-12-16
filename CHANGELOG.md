@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-16
+
+### Changed
+
+- **Breaking:** Support `autumn-web` 0.12. The plugin now needs `autumn-web`
+  0.12. Apps on `autumn-web` 0.11 stay on 0.4.0.
+
 ## [0.4.0] - 2026-11-20
 
 ### Changed
